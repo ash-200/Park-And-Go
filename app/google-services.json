@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "320374394024",
+    "project_id": "park-and-go-c903e",
+    "storage_bucket": "park-and-go-c903e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320374394024:android:e141b1fca6a8e2d42c069d",
+        "android_client_info": {
+          "package_name": "com.example.park_and_go"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "320374394024-es0rbj46dhj9m1s78q7n5fcntdpdflnd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOZZsrzcGcjVu-4Irovir1lu94B8YC2ng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "320374394024-es0rbj46dhj9m1s78q7n5fcntdpdflnd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

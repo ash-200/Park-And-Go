@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#383838"
+    tools:context=".BookSlot"
+    android:backgroundTint="@color/white"
+    >
+
+    <ImageView
+        android:id="@+id/imageView1"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:orientation="horizontal"
+        android:src="@drawable/image1">
+
+    </ImageView>
+
+
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="360dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="12dp"
+
+        android:layout_marginEnd="35dp"
+        android:fontFamily="@font/roboto_black"
+        android:text="Loading.."
+        android:textColor="@color/white"
+        android:textSize="34sp" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="364dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="61dp"
+        android:background="#383838">
+
+        <CheckBox
+            android:id="@+id/checkBox2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="0dp"
+            android:fontFamily="@font/advent_pro_bold"
+            android:onClick="car"
+            android:text="Car"
+            android:textColor="#fff"
+            android:textSize="30dp" />
+
+        <CheckBox
+            android:id="@+id/checkBox3"
+            android:layout_width="193dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginStart="80dp"
+            android:layout_marginTop="0dp"
+            android:layout_marginEnd="30dp"
+            android:layout_toEndOf="@+id/checkBox2"
+            android:fontFamily="@font/advent_pro_bold"
+            android:onClick="bike"
+            android:text="Bike/Scooter"
+            android:textColor="#fff"
+            android:textSize="29dp" />
+
+        <Button
+            android:id="@+id/book"
+            android:layout_width="202dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="98dp"
+            android:layout_marginTop="35dp"
+            android:layout_marginEnd="111dp"
+            android:layout_marginBottom="74dp"
+            android:background="@drawable/curverect"
+            android:text="@string/booknow"
+            android:textSize="24sp"
+            tools:ignore="TouchTargetSizeCheck" />
+
+        <TextView
+            android:id="@+id/textView10"
+            android:layout_width="98dp"
+            android:layout_height="63dp"
+            android:layout_above="@+id/book"
+            android:layout_below="@+id/checkBox2"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="17dp"
+            android:layout_marginBottom="75dp"
+            android:text="Fare"
+            android:textColor="#ffff"
+            android:textSize="30dp" />
+
+        <TextView
+            android:id="@+id/textView13"
+            android:layout_width="234dp"
+            android:layout_height="104dp"
+            android:layout_above="@+id/book"
+            android:layout_below="@+id/checkBox3"
+            android:layout_alignParentEnd="true"
+
+            android:layout_marginStart="49dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="0dp"
+            android:layout_marginBottom="78dp"
+            android:layout_toEndOf="@+id/textView10"
+            android:gravity="top"
+            android:text="Please Select Vehicle"
+            android:textColor="#ffff"
+            android:textSize="30dp" />
+
+
+    </RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient5"
+    tools:context=".BookSlot">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
+
+        android:layout_width="389dp"
+        android:layout_height="496dp"
+        android:layout_margin="10dp"
+        android:background="@drawable/gradient4"
+        app:cardCornerRadius="26dp"
+        app:cardElevation="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.47"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.373">
+
+        <TextView
+            android:id="@+id/name"
+            android:layout_width="350dp"
+            android:layout_height="69dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/alfa_slab_one"
+            android:text="Loading.."
+
+            android:textColor="@color/black"
+            android:textSize="34sp" />
+
+        <TextView
+            android:id="@+id/add"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="80dp"
+
+            android:fontFamily="@font/alfa_slab_one"
+            android:text="Loading.." />
+
+        <CheckBox
+            android:id="@+id/checkBox2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="334dp"
+            android:fontFamily="@font/advent_pro_bold"
+            android:onClick="car"
+            android:text="Car"
+            android:textColor="#7303c0"
+            android:textSize="29dp" />
+
+        <CheckBox
+            android:id="@+id/checkBox3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="394dp"
+            android:fontFamily="@font/advent_pro_bold"
+            android:onClick="bike"
+            android:text="Bike/Scooter"
+            android:textColor="
+#ec38bc"
+            android:textSize="29dp" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="150dp"
+
+            android:fontFamily="@font/alfa_slab_one"
+            android:text="Paking Avaliable"
+            android:textAlignment="center"
+            android:layout_marginStart="10dp"
+            android:textColor="#000C40"
+            android:textSize="24dp"></TextView>
+
+        <TextView
+            android:id="@+id/carslot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="200dp"
+            android:layout_marginStart="10dp"
+            android:fontFamily="@font/advent_pro_bold"
+            android:text="Loading.."
+            android:textColor="@color/teal_200"
+            android:textSize="24dp"></TextView>
+
+        <TextView
+            android:id="@+id/bikesolt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="240dp"
+            android:layout_marginStart="10dp"
+            android:fontFamily="@font/advent_pro_bold"
+            android:text="Loading..."
+            android:textColor="@color/teal_200"
+
+            android:textSize="24dp"></TextView>
+
+        <TextView
+            android:id="@+id/textView16"
+            android:layout_width="375dp"
+            android:layout_height="32dp"
+            android:layout_marginTop="290dp"
+            android:fontFamily="@font/alfa_slab_one"
+            android:text="Select Vechile"
+            android:textAlignment="center"
+            android:textColor="#000C40"
+            android:textSize="24dp" />
+
+
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/book"
+        android:layout_width="242dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/gradient4"
+
+        android:text="@string/ParkNow"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cardView"
+        app:layout_constraintVertical_bias="0.0" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

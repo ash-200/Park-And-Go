@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Park-And-Go</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="scanner">scanner</string>
+    <string name="email"> Email id</string>
+    <string name="pass">Enter Pass</string>
+    <string name="login">Login</string>
+    <string name="user">user</string>
+    <string name="vechile">vechile number:</string>
+    <string name="allreadylogin">All ready Login</string>
+    <string name="password">password</string>
+    <string name="todo">TODO</string>
+    <string name="register">Register</string>
+    <string name="not_register">Not Register?</string>
+    <string name="not_login">not_login</string>
+    <string name="booknow">BookNow</string>
+    <string name="name">Name</string>
+    <string name="vasant_kunj_mall_road_vasant_kunj_ii_vasant_kunj_new_delhi_delhi_110070">Vasant Kunj Mall Road, Vasant Kunj II, Vasant Kunj, New Delhi, Delhi 110070</string>
+    <string name="scanner1">Scanner</string>
+    <string name="Forgot_Password">Forgot Password</string>
+    <string name="ParkNow">parknow</string>
+    <string name="logout">logout</string>
+    <string name="that_s_ok_n_n_just_enter_the_email_address_you_ve_used_to_n_n_register_with_us_and_we_ll_send_you_a_reset_link">That\'s ok....\n\n just enter the email address you\'ve used to\n\n register with us and we\'ll send you a reset link!</string>
+    <string name="did_someone_forgot_their_password">Did someone forgot their password?</string>
+
+</resources>

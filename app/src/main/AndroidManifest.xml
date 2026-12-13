@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.park_and_go">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ParkAndGo">
+        <activity
+            android:name=".payment_successful"
+            android:exported="false" />
+        <activity
+            android:name=".EditProfile"
+            android:exported="false"
+            android:parentActivityName=".navBar"/>
+        <activity
+            android:name=".forgot_pw"
+            android:exported="false" />
+        <activity
+            android:name=".GetParkingId"
+            android:exported="false" />
+        <activity
+            android:name=".custom_layout"
+            android:exported="false" />
+        <activity
+            android:name=".PayNow"
+            android:exported="false" />
+        <activity
+            android:name=".parkNow"
+            android:exported="false" />
+        <activity
+            android:name=".ScannerView"
+            android:exported="false" />
+        <activity
+            android:name=".vechileNo"
+            android:exported="false" />
+        <activity
+            android:name=".numberVerfication"
+            android:exported="false" />
+        <activity
+            android:name=".Otpverification"
+            android:exported="false" />
+        <activity
+            android:name=".BookSlot"
+            android:exported="false"
+            android:parentActivityName=".navBar" />
+        <activity
+            android:name=".Login"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".Register"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".navBar"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>
